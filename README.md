@@ -15,3 +15,4 @@ that strategizes, researches and executes — my own way of working, in the open
 **Stack:** Python · SQL · BigQuery · Cloud Run · FastAPI · Gemini/Claude API · GCP
 
 💬 **Let's talk:** [LinkedIn](https://www.linkedin.com/in/matiasvazques) · [matirvazques@gmail.com](mailto:matirvazques@gmail.com)
+
